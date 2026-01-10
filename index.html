@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <title>goja-store</title>
+
+  <link rel="manifest" href="./web/manifest.json" />
+  <link rel="stylesheet" href="./assets/store.css" />
+</head>
+<body class="bg">
+  <header class="nav">
+    <div class="nav__inner">
+      <div class="nav__brand">goja-store</div>
+      <div class="nav__right">
+        <a class="nav__link" href="#apps">Apps</a>
+        <a class="nav__link" href="#about">About</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero__kicker">GOJA / tailnet apps</div>
+      <h1 class="hero__title">欲しいやつだけ、置く。</h1>
+      <p class="hero__lead">
+        友達限定の“ストア”。<br/>
+        一覧から選んで、商品ページで納得してから入れる。
+      </p>
+      <div class="hero__meta">
+        <span class="pill">Preview on GitHub Pages</span>
+        <span class="pill pill--dim">No paid / No public</span>
+      </div>
+    </section>
+
+    <section class="section" id="apps">
+      <div class="section__head">
+        <h2 class="h2">Apps</h2>
+        <div class="section__sub">いまは goja-cloud だけ（UI確認用）。</div>
+      </div>
+
+      <div class="grid">
+        <!-- App tile -->
+        <a class="tile" href="./goja-cloud.html" aria-label="goja-cloud product page">
+          <div class="tile__icon">
+            <div class="tile__mark">GC</div>
+          </div>
+
+          <div class="tile__body">
+            <div class="tile__name">goja-cloud</div>
+            <div class="tile__tag">Private Cloud</div>
+            <div class="tile__desc">
+              写真もPDFも“置くだけ”。必要なときに、必要な場所へ。
+            </div>
+
+            <div class="tile__cta">
+              <span class="btn btn--ghost">商品ページを見る</span>
+              <span class="chip">8001</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section__head">
+        <h2 class="h2">About</h2>
+        <div class="section__sub">これは“サイト”としてのストア。</div>
+      </div>
+
+      <div class="card">
+        <div class="card__t">設計思想</div>
+        <div class="card__p">
+          アプリの一覧 → 商品ページ → 入れる。<br/>
+          いらない演出は削って、納得して使う。
+        </div>
+      </div>
+
+      <footer class="foot">
+        <div class="foot__line">GOJA STORE (preview)</div>
+        <div class="foot__line foot__line--dim">UI-only repo / replace links later</div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./assets/store.js"></script>
+</body>
+</html>
